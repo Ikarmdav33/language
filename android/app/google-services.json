@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "966710586738",
+    "project_id": "ikramdav-31e33",
+    "storage_bucket": "ikramdav-31e33.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966710586738:android:f5c9d5cdac1ee4b369c1eb",
+        "android_client_info": {
+          "package_name": "com.example.language"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAy0LrCeRUCLQM7EQV4N5hilBqEm_1KsLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966710586738:android:005794378cb75fa469c1eb",
+        "android_client_info": {
+          "package_name": "com.example.website"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAy0LrCeRUCLQM7EQV4N5hilBqEm_1KsLA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
